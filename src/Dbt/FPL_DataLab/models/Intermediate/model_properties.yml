@@ -50,6 +50,13 @@ models:
           - unique
           - not_null
 
+  - name: int_team_latest_form_ranking
+    columns:
+      - name: team_id
+        data_tests:
+          - unique
+          - not_null
+
 
 
 
