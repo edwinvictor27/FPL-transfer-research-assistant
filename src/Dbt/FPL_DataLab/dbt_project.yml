@@ -44,6 +44,9 @@ models:
       
       int_team_latest_form_ranking:
         +materialized: ephemeral
+
+      int_team_cleansheets_rank:
+        +materialzed: ephemeral
         
     marts:
       +materialized: view
