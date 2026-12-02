@@ -46,7 +46,10 @@ models:
         +materialized: ephemeral
 
       int_team_cleansheets_rank:
-        +materialzed: ephemeral
+        +materialized: ephemeral
+
+      int_most_goals_conceded_last_3_games:
+        +materialized: ephemeral
         
     marts:
       +materialized: view

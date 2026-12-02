@@ -59,7 +59,7 @@ models:
   
   - name: int_team_cleansheets_rank
     columns:
-      - name: team_id
+      - name: football_club_name
         data_tests:
           - unique
           - not_null
