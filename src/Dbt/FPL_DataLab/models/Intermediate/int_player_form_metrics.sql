@@ -88,15 +88,6 @@ on (fs.player_id = gws.player_id) and (fs.fixture_id = gws.fixture_id)
 select 
     gameweek, 
     cte.player_id, 
-    pms.recent_form_rating,
-    total_minutes_played,
-    total_games_starts,
-    round(
-    total_minutes_played * 100.0 /
-    nullif(gameweek * 90, 0), 2) as minutes_played_percentage, 
-    round(
-    total_games_starts * 100.0 /
-    nullif(gameweek, 0), 2) as games_starts_percentage,
     goals_scored_in_last_5_games, 
     assists_in_last_5_games, 
     avg_defcon_in_last_five_game,
