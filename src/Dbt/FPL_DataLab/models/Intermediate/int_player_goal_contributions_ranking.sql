@@ -1,6 +1,8 @@
 with goal_contribution as (
 select 
     gameweek,
+    player_id,
+    team,
     web_name as player_name,
     goals_scored_in_last_5_games + assists_in_last_5_games as goals_contribution_in_last_5_games
 from 
